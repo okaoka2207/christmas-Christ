@@ -131,6 +131,17 @@ p{margin:0 0 18px}
   .nav a:last-child{border-bottom:0}
   .nav a:hover{background:transparent; color:var(--red)}
 }
+
+/* timetable */
+.tt{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.tt>li{display:grid;grid-template-columns:5.4em 1fr;gap:clamp(10px,3vw,24px);padding:18px 0;border-bottom:1px solid var(--line)}
+.tt .t{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;font-size:20px;line-height:1.3;color:var(--red);letter-spacing:.06em;font-weight:700}
+.tt .h{margin:0;font-size:16.5px;font-weight:700;letter-spacing:.03em;color:var(--ink)}
+.tt .d{margin:4px 0 0;font-size:15px;color:var(--muted);line-height:1.8}
+.tt ul{margin:9px 0 0;padding-left:1.15em;font-size:14.5px;color:var(--muted);line-height:1.85}
+.tt ul li{margin:0 0 3px}
+.tt .final .h{color:var(--red-deep)}
+@media (max-width:560px){.tt>li{grid-template-columns:1fr;gap:4px}.tt .t{font-size:18px}}
 </style>
 </head>
 <body>
@@ -144,6 +155,7 @@ p{margin:0 0 18px}
     <nav class="nav" id="site-nav" aria-label="サイト内メニュー">
       <a href="#outline">概要</a>
       <a href="#program">当日の内容</a>
+      <a href="#timetable">タイムテーブル</a>
       <a href="#guests">ゲスト</a>
       <a href="#support">募金のゆくえ</a>
       <a href="#access">アクセス</a>
@@ -225,6 +237,67 @@ p{margin:0 0 18px}
       <h3>チャリティ募金</h3><p>募金箱に寄せられた募金・寄付金は、被災地へ「現金」として届けます。</p>
     </div>
   </div>
+</section>
+
+<section id="timetable">
+  <h2><span class="en">TIMETABLE</span>タイムテーブル</h2>
+  <div class="rule"></div>
+  <p class="muted" style="margin-bottom:20px">※ 時刻は予定です。進行により前後することがあります。</p>
+  <ol class="tt">
+    <li>
+      <div class="t">10:40</div>
+      <div><p class="h">幕開演奏</p><p class="d">嘉門熊三カルテット</p></div>
+    </li>
+    <li>
+      <div class="t">11:00</div>
+      <div>
+        <p class="h">開会式</p>
+        <p class="d">司会：健軍校区防犯会長　坂崎 伸一 様</p>
+        <ul>
+          <li>主催者 実行委員長挨拶　三島 良之</li>
+          <li>共催 健軍校区自治協議会 会長　城戸 健次</li>
+          <li>共催 健軍校区2町内 会長　中村 芳興</li>
+          <li>来賓祝辞　熊本県議会議員　堤 泰之 様</li>
+          <li>来賓祝辞　東警察署 署長　木嶋 直高 様</li>
+          <li>来賓祝辞　熊本市健康福祉局保健衛生部長　中林 秀和 様</li>
+          <li>来賓紹介</li>
+          <li>主催者代表挨拶　府内 久子</li>
+          <li>会場内紹介　堤 雅</li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <div class="t">11:30</div>
+      <div>
+        <p class="h">ステージ</p>
+        <ul>
+          <li>YOSAKOI　連☆鈴舞</li>
+          <li>崇城大学華咲流舞</li>
+          <li>アロハウクレレ</li>
+        </ul>
+      </div>
+    </li>
+    <li>
+      <div class="t">13:30</div>
+      <div><p class="h">石原・中村ダンス教室</p></div>
+    </li>
+    <li>
+      <div class="t">14:00</div>
+      <div><p class="h">ダンススタジオ シュガーヒル</p></div>
+    </li>
+    <li>
+      <div class="t">14:30</div>
+      <div><p class="h">ゲストダンス</p></div>
+    </li>
+    <li>
+      <div class="t">15:00</div>
+      <div><p class="h">菊陽武蔵剣豪太鼓</p></div>
+    </li>
+    <li class="final">
+      <div class="t">15:30</div>
+      <div><p class="h">閉会の辞</p><p class="d">全員にプレゼント配布</p></div>
+    </li>
+  </ol>
 </section>
 
 <section id="guests">
@@ -318,5 +391,6 @@ p{margin:0 0 18px}
 })();
 </script>
 
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
